@@ -120,79 +120,79 @@
 
 
 
-const user1 = {
-  hobby: "football",
-  premium: true,
-};
-const { hobby, premium } = user1;
-console.log(hobby, premium);
+// const user1 = {
+//   hobby: "football",
+//   premium: true,
+// };
+// const { hobby, premium } = user1;
+// console.log(hobby, premium);
 
 
-const user = {
-  name: "Kolya",
-  age: 14,
-  isStudent: true,
-};
+// const user = {
+//   name: "Kolya",
+//   age: 14,
+//   isStudent: true,
+// };
 
-const { name, age, isStudent } = user;
-console.log(name, age, isStudent);
-
-
-const people = {
-  oleg: 20,
-  vitalik: 50,
-  vadim: 40,
-  andryy: 0,
-};
-
-const { oleg, vitalik, vadim, andryy } = people;
-console.log(oleg, vitalik, vadim, andry);
+// const { name, age, isStudent } = user;
+// console.log(name, age, isStudent);
 
 
-const workers = {
-  oleksandr: 12000,
-  lucas: 10000,
-  vladP: 13000,
-  maksim: 20000,
-  yaroslavK: 11500,
-};
+// const people = {
+//   oleg: 20,
+//   vitalik: 50,
+//   vadim: 40,
+//   andryy: 0,
+// };
 
-const { oleksandr, lucas, vladP, maksim, yaroslavK } = workers;
-console.log(oleksandr, lucas, vladP, maksim, yaroslavK);
-
-
-const products = [
-  { nameOfProduct: "Laptop", price: 1200, category: "electronics" },
-  { nameOfProduct: "Headphones", price: 80, category: "electronics" },
-  { nameOfProduct: "Chair", price: 150, category: "furniture" },
-  { nameOfProduct: "Mug", price: 12, category: "kitchen" },
-];
-
-const [item1, item2, item3, item4] = products;
-console.log(item1);
-console.log(item2);
-console.log(item3);
-console.log(item4);
+// const { oleg, vitalik, vadim, andry } = people;
+// console.log(oleg, vitalik, vadim, andry);
 
 
+// const workers = {
+//   oleksandr: 12000,
+//   lucas: 10000,
+//   vladP: 13000,
+//   maksim: 20000,
+//   yaroslavK: 11500,
+// };
 
-const store = [
-  { productName: "Laptop", price: 1200, quantity: 3 },
-  { productName: "Headphones", price: 80, quantity: 10 },
-  { productName: "Mouse", price: 25, quantity: 50 },
-  { productName: "Keyboard", price: 45, quantity: 20 },
-  { productName: "Chair", price: 150, quantity: 5 },
-  { productName: "Mug", price: 12, quantity: 100 },
-];
+// const { oleksandr, lucas, vladP, maksim, yaroslavK } = workers;
+// console.log(oleksandr, lucas, vladP, maksim, yaroslavK);
 
-const [obj1 = { productName, price, quantity }, obj2, obj3, obj4, obj5, obj6] =
-  store;
-console.log(obj1);
-console.log(obj2);
-console.log(obj3);
-console.log(obj4);
-console.log(obj5);
-console.log(obj6);
+
+// const products = [
+//   { nameOfProduct: "Laptop", price: 1200, category: "electronics" },
+//   { nameOfProduct: "Headphones", price: 80, category: "electronics" },
+//   { nameOfProduct: "Chair", price: 150, category: "furniture" },
+//   { nameOfProduct: "Mug", price: 12, category: "kitchen" },
+// ];
+
+// const [item1, item2, item3, item4] = products;
+// console.log(item1);
+// console.log(item2);
+// console.log(item3);
+// console.log(item4);
+
+
+
+// const store = [
+//   { productName: "Laptop", price: 1200, quantity: 3 },
+//   { productName: "Headphones", price: 80, quantity: 10 },
+//   { productName: "Mouse", price: 25, quantity: 50 },
+//   { productName: "Keyboard", price: 45, quantity: 20 },
+//   { productName: "Chair", price: 150, quantity: 5 },
+//   { productName: "Mug", price: 12, quantity: 100 },
+// ];
+
+// const [obj1 = { productName, price, quantity }, obj2, obj3, obj4, obj5, obj6] =
+//   store;
+// console.log(obj1);
+// console.log(obj2);
+// console.log(obj3);
+// console.log(obj4);
+// console.log(obj5);
+// console.log(obj6);
 
 
 // 2. Напиши сценарій керування особистим кабінетом інтернет-банку. Є об'єкт account в якому необхідно реалізувати методи для роботи з балансом та історією транзакцій.
